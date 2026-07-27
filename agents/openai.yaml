@@ -1,0 +1,7 @@
+interface:
+  display_name: "Guofeng PPT · 国风演示"
+  short_description: "以宣纸、宫墙红与鎏金风格制作任意主题演示"
+  default_prompt: "Use $guofengppt to create a polished Chinese-style presentation for any topic."
+
+policy:
+  allow_implicit_invocation: true
