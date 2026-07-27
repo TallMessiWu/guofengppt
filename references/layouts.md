@@ -37,7 +37,9 @@
 
 ## G01 · 封面
 
-适合述职、年终总结、项目复盘和技术演讲开场。保持浅宣纸底，月轮置中，山水压底，梅枝偏左，印章偏右。
+适合所有题材的正式开场。保持浅宣纸底，月轮置中，山水压底，梅枝偏左，原始双色祥云位于左上，印章偏右。
+
+G01 是特殊布局：从 `assets/template.html` 的示例封面起步，只替换文字，不重建 `.deco`。其中 7KB 的 `<svg class="cloud">` 是原稿资产，必须原样保留；下面骨架为便于阅读省略其长路径，不能把省略注释直接当成成品。
 
 ```html
 <section class="slide cover light is-active" data-layout="G01" data-title="封面 · [短标题]">
@@ -50,6 +52,7 @@
       <g stroke="#8C2018" stroke-width="1.6" fill="none"><path d="M10 110 C40 80 55 60 70 30"/><path d="M40 78 C50 70 62 70 70 60"/></g>
       <g fill="#B0271E"><circle cx="72" cy="28" r="5"/><circle cx="82" cy="22" r="5"/><circle cx="78" cy="38" r="5"/><circle cx="88" cy="34" r="5"/><circle cx="80" cy="30" r="3" fill="#F3ECDC"/></g>
     </svg>
+    <!-- REQUIRED: preserve the complete original <svg class="cloud"> block from assets/template.html here. -->
     <svg class="mountains" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
       <defs><linearGradient id="g01-m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E8E80" stop-opacity=".30"/><stop offset="1" stop-color="#3E8E80" stop-opacity=".05"/></linearGradient><linearGradient id="g01-m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F6F8B" stop-opacity=".38"/><stop offset="1" stop-color="#1F6F8B" stop-opacity=".06"/></linearGradient></defs>
       <path fill="url(#g01-m1)" stroke="#F6D77E" stroke-width="1.8" stroke-opacity=".7" d="M0 300 C220 200 360 250 560 210 C760 170 900 250 1100 200 C1260 165 1360 220 1440 200 L1440 400 L0 400 Z"/>

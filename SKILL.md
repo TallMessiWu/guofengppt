@@ -84,6 +84,7 @@ node <SKILL_ROOT>/scripts/scaffold-deck.mjs --output "<目标目录>/ppt/index.h
 - 标题和大数字用 `var(--serif)`；正文用 `var(--sans)`；手写短句与中文序号用 `var(--brush)`；标签、代码和页眉用 `var(--mono)`。
 - 浅页是暖宣纸，不改成纯白；深页是宫墙红，不改成黑色或蓝黑科技风。
 - 保留描金双线框、回纹饰带、宣纸噪点和轻暗角。装饰透明度低于正文，不把纹样当壁纸铺满。
+- 必须保留模板中的原始 `CLOUD_URI` 祥云矢量、错行平铺与明暗染色逻辑；不得用贝塞尔波浪线、通用云朵图标或重新绘制的近似纹样替代。G01 封面的 `<svg class="cloud">` 也要原样保留，只调整位置和尺寸。
 - 不用 emoji 充当图标。功能图标使用模板内 Lucide。
 - 卡片依靠留白、细线和字级组织；避免玻璃拟态、厚阴影、霓虹、彩色渐变与大圆角。
 
@@ -107,6 +108,8 @@ node <SKILL_ROOT>/scripts/scaffold-deck.mjs --output "<目标目录>/ppt/index.h
 - `B` 动态/静态低功耗切换
 - `prefers-reduced-motion` 降级
 - 断网时字体和图标 fallback，且内容仍可读
+
+修改全局背景脚本或封面装饰后必须运行校验器；它会校验原始祥云 URI 的 SHA-256 指纹，并拒绝简化云纹。
 
 ### 8. 验证与交付
 
